@@ -15,7 +15,7 @@ int main()
 	Password pwd;
 	std::cin >> pwd.value;
 
-	if (!strcmp(pwd.value, "********"))
+	if (!strcmp(pwd.value, "********")) // need to change the !strcmp to strcmp
 		pwd.incorrect = false;
 
 	if(!pwd.incorrect)
@@ -23,3 +23,5 @@ int main()
 
 	return 0;
 }
+
+// the code need to check that the password of the user is not more then 16 bits because if yes its overflow 

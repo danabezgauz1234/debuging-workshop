@@ -19,13 +19,7 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="..\DebugWorkshop\SafeAndSound\part1.cpp" />
-    <ClCompile Include="..\DebugWorkshop\SafeAndSound\part2.cpp" />
-    <ClCompile Include="..\DebugWorkshop\SafeAndSound\SafeAndSound.cpp" />
-  </ItemGroup>
-  <ItemGroup>
-    <ClInclude Include="..\DebugWorkshop\SafeAndSound\part1.h" />
-    <ClInclude Include="..\DebugWorkshop\SafeAndSound\part2.h" />
+    <ClCompile Include="..\DebugWorkshop\ImagesAndWords\Images.cpp" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>
